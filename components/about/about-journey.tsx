@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Scale, PenLine, ShoppingCart, TrendingUp, Bot, Briefcase } from 'lucide-react'
+import { Scale, PenLine, ShoppingCart, TrendingUp, Bot, Briefcase, Target } from 'lucide-react'
 
 const milestones = [
   {
@@ -37,6 +37,13 @@ const milestones = [
     icon: Briefcase,
     role: 'Independent Consultant',
     description: 'Now working independently — helping businesses grow through consulting, marketing execution, digital product development, and AI enablement.',
+    accent: true,
+  },
+  {
+    year: '2026–Present',
+    icon: Target,
+    role: 'Performance Marketing',
+    description: 'Joined Jet Commerce Global, managing marketplace advertising for client accounts.',
     accent: true,
   },
 ]

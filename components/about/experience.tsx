@@ -1,17 +1,16 @@
 const experiences = [
   {
-     {
-    period: 'Dec 2026 - Present',
-    role: 'Marketig Performance',
+    period: 'Dec 2026 – Present',
+    role: 'Performance Marketing',
     company: 'Jet Commerce Global',
     bullets: [
-      'Responsible for managing Advertiseminet for Client Marketplace ',
-      'Conducting trend research and monitored campaign performance',
-      'Conducting day to day analitical overview for Marketplace Advertisement',
+      'Managing Marketplace advertisements for client accounts',
+      'Conducting trend research and monitoring campaign performance',
+      'Running day-to-day analytical reviews for Marketplace Advertisement',
     ],
   },
 {
-    period: 'Nov 2023 – August 2026',
+    period: 'Nov 2023 – Aug 2026',
     role: 'Digital Marketing Specialist',
     company: 'PT Ecotech Teknologi',
     bullets: [
