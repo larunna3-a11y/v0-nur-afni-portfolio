@@ -130,15 +130,12 @@ export function RecruitHero() {
           initial="initial"
           animate="animate"
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="mt-10 flex flex-wrap gap-4 text-sm text-[#9B97C0]"
+          className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#9B97C0]"
         >
-          <span>📍 Jakarta, Indonesia</span>
-          <span>•</span>
-          <span>💼 Performance Marketing at Jet Commerce Global</span>
-          <span>•</span>
-          <span>4+ Years Experience</span>
-          <span>•</span>
-          <span>🌐 Remote Available</span>
+          <span className="whitespace-nowrap">📍 Jakarta, Indonesia</span>
+          <span className="whitespace-nowrap">💼 Performance Marketing at Jet Commerce Global</span>
+          <span className="whitespace-nowrap">4+ Years Experience</span>
+          <span className="whitespace-nowrap">🌐 Remote Available</span>
         </motion.div>
       </div>
     </section>
