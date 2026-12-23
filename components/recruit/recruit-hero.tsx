@@ -77,7 +77,7 @@ export function RecruitHero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mt-6 text-lg text-[#9B97C0] max-w-2xl leading-relaxed"
         >
-          Digital Marketing Specialist with 3+ years scaling revenue across Shopee, TikTok Shop, Lazada, and Tokopedia. I design marketplace growth strategies, manage multi-million rupiah ad budgets, and drive sustainable business results through data-driven campaigns.
+          Digital Marketing Specialist with 4+ years scaling revenue across Shopee, TikTok Shop, Lazada, and Tokopedia. I design marketplace growth strategies, manage multi-million rupiah ad budgets, and drive sustainable business results through data-driven campaigns.
         </motion.p>
 
         <motion.div
@@ -134,7 +134,9 @@ export function RecruitHero() {
         >
           <span>📍 Jakarta, Indonesia</span>
           <span>•</span>
-          <span>💼 3+ Years Experience</span>
+          <span>💼 Performance Marketing at Jet Commerce Global</span>
+          <span>•</span>
+          <span>4+ Years Experience</span>
           <span>•</span>
           <span>🌐 Remote Available</span>
         </motion.div>
