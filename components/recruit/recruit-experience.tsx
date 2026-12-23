@@ -4,9 +4,20 @@ import { motion } from 'framer-motion'
 
 const experiences = [
   {
+    role: 'Performance Marketing',
+    company: 'Jet Commerce Global',
+    period: 'Dec 2026 – Present',
+    description: 'Managing marketplace advertising for client accounts, from campaign setup to performance analysis.',
+    achievements: [
+      'Managing Marketplace advertisements for client accounts',
+      'Conducting trend research and monitoring campaign performance',
+      'Running day-to-day analytical reviews for Marketplace Advertisement',
+    ],
+  },
+  {
     role: 'Digital Marketing Specialist',
     company: 'PT Ecotech Teknologi',
-    period: 'Nov 2023 – Present',
+    period: 'Nov 2023 – Aug 2026',
     description: 'Managing digital campaigns for QCY, Choetech, and Priskila across social media, paid ads, and marketplace platforms.',
     achievements: [
       'Increased marketplace revenue from Rp95.7M to Rp180.4M within 4 months through integrated campaign strategy',
